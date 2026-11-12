@@ -295,13 +295,13 @@
     const LOGOS = {
       'claude':     { svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><rect width="36" height="36" rx="8" fill="#cc5f3a"/><g transform="translate(18,18)" fill="#fff"><ellipse cx="0" cy="-7" rx="1.5" ry="4.5" transform="rotate(0)"/><ellipse cx="0" cy="-7" rx="1.5" ry="4.5" transform="rotate(40)"/><ellipse cx="0" cy="-7" rx="1.5" ry="4.5" transform="rotate(80)"/><ellipse cx="0" cy="-7" rx="1.5" ry="4.5" transform="rotate(120)"/><ellipse cx="0" cy="-7" rx="1.5" ry="4.5" transform="rotate(160)"/><ellipse cx="0" cy="-7" rx="1.5" ry="4.5" transform="rotate(200)"/><ellipse cx="0" cy="-7" rx="1.5" ry="4.5" transform="rotate(240)"/><ellipse cx="0" cy="-7" rx="1.5" ry="4.5" transform="rotate(280)"/><ellipse cx="0" cy="-7" rx="1.5" ry="4.5" transform="rotate(320)"/></g></svg>' },
       'copilot':    { src: 'https://copilot.microsoft.com/favicon.ico' },
-      'chatgpt':    { src: 'https://chatgpt.com/favicon.ico' },
+      'chatgpt':    { src: 'https://www.google.com/s2/favicons?domain=chatgpt.com&sz=64', filter: 'invert(1) brightness(1.8)' },
       'cursor':     { src: 'https://www.cursor.com/favicon.ico' },
       'replit':     { src: 'https://cdn.replit.com/dotcom/favicon-196.png' },
       'lovable':    { src: 'https://lovable.dev/favicon.ico' },
       'stitch':     { src: 'https://www.gstatic.com/images/branding/product/2x/googleg_48dp.png' },
       'impeccable': { svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><circle cx="18" cy="18" r="18" fill="#2a2a2a"/><text x="18" y="25" font-family="Georgia,serif" font-size="26" font-style="italic" fill="#f0f0f0" text-anchor="middle">/</text></svg>' },
-      'pencil':     { svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><circle cx="18" cy="18" r="18" fill="#fff"/><rect x="8" y="8" width="4" height="20" fill="#111"/><rect x="15" y="8" width="11" height="14" fill="#F5B800"/><polygon points="15,22 26,22 20.5,29" fill="#2a2a2a"/></svg>' },
+      'pen':        { src: 'data:image/png;base64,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' },
       'paper':      { src: 'https://paper.design/favicon.ico' },
       'github':     { src: 'https://github.githubassets.com/favicons/favicon.png', filter: 'invert(1) brightness(1.8)' },
     };
@@ -320,7 +320,7 @@
       { name: 'lovable',    url: 'https://lovable.dev' },
       { name: 'stitch',     url: 'https://stitch.withgoogle.com' },
       { name: 'impeccable', url: 'https://impeccable.style/' },
-      { name: 'pencil',     url: 'https://www.pencil.dev/' },
+      { name: 'pen',        url: 'https://www.pencil.dev/' },
       { name: 'paper',      url: 'https://paper.design/' },
       { name: 'github',     url: 'https://github.com/dollmarc' },
     ];
@@ -338,7 +338,9 @@
     function load() {
       try {
         const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
-        return Array.isArray(saved) && saved.length ? saved : [...defaults];
+        if (!Array.isArray(saved) || !saved.length) return [...defaults];
+        saved.forEach(t => { if (t.name && t.name.toLowerCase() === 'pencil') t.name = 'pen'; });
+        return saved;
       } catch { return [...defaults]; }
     }
 
